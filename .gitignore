@@ -1,0 +1,46 @@
+# STM32CubeIDE Build Output
+Debug/
+Release/
+
+# Compiled Object files
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.app
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+
+# Dependency files
+*.d
+
+# Build artifacts
+*.cyclo
+*.su
+
+# IDE Settings (optional - remove these lines if you want to share settings)
+.settings/
+.metadata/
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
