@@ -2,9 +2,6 @@
 
 A modular, generic NOR flash storage driver for STM32 microcontrollers. Designed for storing multiple data structures in separate flash sectors with automatic index management.
 
-![STM32L496ZG](https://img.shields.io/badge/MCU-STM32L496ZG-blue)
-![MX29LV640EB](https://img.shields.io/badge/Flash-MX29LV640EB-green)
-![License](https://img.shields.io/badge/License-MIT-yellow)
 
 ##  Table of Contents
 
@@ -34,6 +31,9 @@ This project demonstrates how to:
 | **NOR Flash** | MX29LV640EB (8MB, 134 sectors × 64KB, 8-bit data bus) |
 | **Interface** | FMC Bank 1, Memory-mapped at 0x60000000 |
 | **Debug** | UART1 @ 115200 baud |
+
+![WhatsApp Image 2025-12-12 at 6 43 24 PM](https://github.com/user-attachments/assets/fdc81879-1f1d-44b2-9ab0-81778017a02a)
+
 
 ### Pin Configuration
 
@@ -234,10 +234,4 @@ NOR Flash (8MB) - MX29LV640EB
 4. Flash to target
 5. Connect UART1 (115200 baud) to view output
 
-##  License
 
-MIT License - Feel free to use in your projects!
-
-##  Contributing
-
-Issues and PRs welcome!
